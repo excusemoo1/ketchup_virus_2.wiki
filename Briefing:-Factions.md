@@ -6,7 +6,7 @@ After 15 Years of cold war between the western ![alt](http://93.186.198.97:8080/
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mBm4RKYqGmeKRXB?file=/&fileId=169&x=1920&y=1080&a=true&etag=d3c31618252a84bafe9dc4d0357dd6e9)  [Defence Treaty Union (DTU)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU)) ![](https://i.imgur.com/uU0tUxQ.png)
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/K4tHwFjb5NEmqLf?file=/&fileId=171&x=1920&y=1080&a=true&etag=d5df6db00c76c9dc1e8d3683c037d9aal) [Red United Front](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Red-United-Front-(RUF))
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/K4tHwFjb5NEmqLf?file=/&fileId=171&x=1920&y=1080&a=true&etag=d5df6db00c76c9dc1e8d3683c037d9aal) [Red United Front (RUF)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Red-United-Front-(RUF)) ![](https://i.imgur.com/uU0tUxQ.png)
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) Northern Commonwealth (NC) | ![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))
 
