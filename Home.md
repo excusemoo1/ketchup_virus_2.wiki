@@ -10,12 +10,11 @@ Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.
 - Firearms ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a) ([[TaCZ] Timeless and Classics Zero Guns](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero)) with a lot of Addons
 - Tanks and Military Equipment) (![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a) [[SBW] Superb Warfare](https://www.curseforge.com/minecraft/mc-mods/superb-warfare) with a lot of Addons & ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a) [Immersive Vehicles](https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator) with a lot of Addons)
 - Loads of Melee Weapons ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a) ([Apocalypse Now - Post Apocalyptic Arsenal](https://www.curseforge.com/minecraft/mc-mods/apocalypse-now), ![](http://93.186.198.97:8080/apps/files_sharing/publicpreview/qXGJ3tAwgJ3LZaE?file=/&fileId=165&x=1920&y=1080&a=true&etag=d69a7f2e0df5e76c7743d09c624955cb) [Ketchup Stuff](https://github.com/excusemoo1/ketchup_virus_2/wiki/Ketchup-Stuff) and others)
-- Proximity Chat (Simple Voice Chat)
-- Structures to Loot (Abandoned Urban and others)
-- Some Basic Technology (Thermal Series & Mekanism)
-- A Basic Skill System (Pufferfish Skills)
-- Some Items I added are a bit cursed
-- and some more
+- Proximity Chat ([Simple Voice Chat](https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat))
+- Structures to Loot ([Abandoned Urban](https://www.curseforge.com/minecraft/mc-mods/abandoned-urban) and others)
+- Some Basic Technology ([Thermal Series](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion) & [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism))
+- A Basic Skill System ([Pufferfish Skills](https://www.curseforge.com/minecraft/mc-mods/puffish-skills))
+
 
 The name comes from the Videos by ForgeLabs... In one Video he called it the Mustard Virus so I made the Ketchup Virus :smile:
 
