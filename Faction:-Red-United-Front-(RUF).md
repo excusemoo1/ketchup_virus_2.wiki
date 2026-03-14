@@ -1,4 +1,4 @@
-# Red United Fron (RUF)
+# Red United Front (RUF)
 ![alt](https://i.imgur.com/9coIIRZ.png)
 
 ![](https://i.imgur.com/uU0tUxQ.png) [Factions Overview](https://github.com/excusemoo1/ketchup_virus_2/wiki/Briefing:-Factions)
