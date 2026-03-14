@@ -1,1 +1,2 @@
-![alt](https://i.imgur.com/SAEvLMF.png) Defence Treaty Union (DTU)
+![alt](https://i.imgur.com/SAEvLMF.png)
+# Defence Treaty Union (DTU)
