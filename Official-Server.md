@@ -12,8 +12,7 @@ The Official Server is already in the Server List when you download the Pack [he
 ## Setup: Loot Crates at Spawn
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/QaPY9d793Bkk3RW?file=/&fileId=436&x=1920&y=1080&a=true&etag=ae58a979af384a3e45930f39740d1301)
 
-### Tier 1 Loot Box ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/m8YATxXCQJbxSmJ?file=/&fileId=434&x=1920&y=1080&a=true&etag=fad7a849b9febcdec27d826b9c8c45fe) Tier 1
- **(Buyable in the Adminshop for $ 499,99)**
+### ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/m8YATxXCQJbxSmJ?file=/&fileId=434&x=1920&y=1080&a=true&etag=fad7a849b9febcdec27d826b9c8c45fe) Tier 1 Loot Box  **(Buyable in the Adminshop for $ 499,99)**
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/WqJQePyfn6szSMM?file=/&fileId=439&x=1920&y=1080&a=true&etag=87b68f4907f30726642bb423bec9ce83)
 
 ### Tier 2 Loot Box ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/DbPyGbZRmRMMRx6?file=/&fileId=435&x=1920&y=1080&a=true&etag=1a9d1d8d896fee35943366441e77b9c2)
