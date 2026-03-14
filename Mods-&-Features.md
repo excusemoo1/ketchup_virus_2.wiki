@@ -21,7 +21,7 @@ It adds a whole bunch of Stuff to the Game. I created this Mod to add items I ne
 - **Early Game Tools** (like a Handsaw, Mortar, Crushing & Smithing Hammer & Wirecutters)
 - **Foods** (Reformed Meat, Flesh Jerky, Backfisch & Smoked varients of fishes) 
 - **Some Medical Stuff** (Like a Bandage, some Pills & a Stim Pack)
-- **Scrap Items** (I made an entire [Trash System](TBA) Trash System for my Modpack ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6GEbJsrzbXTGcLF?file=/&fileId=160&x=1920&y=1080&a=true&etag=46d3c45af537e7647956ac1ef3a468eb)[Ketchup Virus 2](https://www.technicpack.net/modpack/ketchup-virus-2.2010473) for Forge 1.20.1 to get Resources)
+- **Scrap Items** (I made an entire [Trash System](https://github.com/excusemoo1/ketchup_virus_2/wiki/Mods-&-Features#trash-system) Trash System for my Modpack ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6GEbJsrzbXTGcLF?file=/&fileId=160&x=1920&y=1080&a=true&etag=46d3c45af537e7647956ac1ef3a468eb)[Ketchup Virus 2](https://www.technicpack.net/modpack/ketchup-virus-2.2010473) for Forge 1.20.1 to get Resources)
 - **Some Music Discs** (Like Prussias Glory March in different variants, the Internationale & The Anthem of the German Democratic Republic and more)
 - **Some Crafting Ingredients I needed for the Pack** (Like a Basic Processor, some missing Ore Dusts and Plastic) 
 
