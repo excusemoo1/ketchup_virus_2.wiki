@@ -33,7 +33,6 @@ The Official Server is already in the Server List when you download the Pack [he
 
 ![](https://i.imgur.com/uU0tUxQ.png) [Briefing: Alliances at War (Overview over the Main Factions](https://github.com/excusemoo1/ketchup_virus_2/wiki/Briefing:-Alliances-at-War))
 
-## Members
 ### excuse_moo
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mSPB2QiNR6MZNgS?file=/&fileId=179&x=1920&y=1080&a=true&etag=4d939607dc844118e28f4b4463c5f7f4)
 
