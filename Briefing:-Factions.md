@@ -4,10 +4,10 @@ After 15 Years of cold war between the western ![alt](http://93.186.198.97:8080/
 
 **Factions** 
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mBm4RKYqGmeKRXB?file=/&fileId=169&x=1920&y=1080&a=true&etag=d3c31618252a84bafe9dc4d0357dd6e9) Defence Treaty Union (DTU) [![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)**]
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mBm4RKYqGmeKRXB?file=/&fileId=169&x=1920&y=1080&a=true&etag=d3c31618252a84bafe9dc4d0357dd6e9) Defence Treaty Union (DTU) [![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))]
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/K4tHwFjb5NEmqLf?file=/&fileId=171&x=1920&y=1080&a=true&etag=d5df6db00c76c9dc1e8d3683c037d9aal) Red United Fron (RUF) [Wiki]
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/K4tHwFjb5NEmqLf?file=/&fileId=171&x=1920&y=1080&a=true&etag=d5df6db00c76c9dc1e8d3683c037d9aal) Red United Fron (RUF) [![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))]
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) Northern Commonwealth (NC)[Wiki]
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) Northern Commonwealth (NC) [![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))]
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/MdxooQCSx5frFKY?file=/&fileId=170&x=1920&y=1080&a=true&etag=a5d31d8e3a1a223560da72ec3aa9eacb) Liberation Army of the People (LAP) [Wiki]
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/MdxooQCSx5frFKY?file=/&fileId=170&x=1920&y=1080&a=true&etag=a5d31d8e3a1a223560da72ec3aa9eacb) Liberation Army of the People (LAP) [![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))]
