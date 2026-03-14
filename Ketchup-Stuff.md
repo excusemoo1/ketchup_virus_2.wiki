@@ -1,4 +1,4 @@
-# # Ketchup Stuff Mod
+# # Ketchup World Mod
 Ketchup Stuff is a mod by excuse_moo. It was created with [MCreator](https://mcreator.net/) for the Minecraft Version 1.20.1. It adds a whole bunch of Stuff to the Game. 
 
 **Like:**
