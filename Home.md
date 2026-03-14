@@ -13,13 +13,14 @@
 - Some Basic Technology (![alt](https://i.imgur.com/5tMJUvi.png) [Thermal Series](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion) & ![alt](https://i.imgur.com/5tMJUvi.png) [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism))
 - A Basic Skill System (![alt](https://i.imgur.com/5tMJUvi.png) [Pufferfish Skills](https://www.curseforge.com/minecraft/mc-mods/puffish-skills))
 
-
-
-
 **![](https://i.imgur.com/65A1uZN.png) [Discord Link](http://discord.gg/N6JR4cbBzU)** |
 ![](https://i.imgur.com/uU0tUxQ.png) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
 ![](https://i.imgur.com/uU0tUxQ.png)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | ![alt](https://i.imgur.com/w5sXeRf.png) **[Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)**
 
+**Official Server**
+![alt](https://i.imgur.com/7VGwAAb.png) [Official Server](TBA)
+
+**Content:**
 ![](https://i.imgur.com/IyUy38S.png) **excuse_moo** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
 
 ![](https://i.imgur.com/J5DR4rk.png)  **Magenta_Two** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
