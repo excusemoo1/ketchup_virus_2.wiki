@@ -15,7 +15,7 @@ Welcome to the Ketchup Virus_2 wiki!
 - Some Basic Technology (![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a) [Thermal Series](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion) & [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism))
 - A Basic Skill System (![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a) [Pufferfish Skills](https://www.curseforge.com/minecraft/mc-mods/puffish-skills))
 
-The name of the Modpack was inspired by the Videos made by (![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/q7JQT2PGL7wQmmp?file=/&fileId=168&x=1920&y=1080&a=true&etag=fae8042c885f36bcd36a8afc4515c4bc) [ForgeLabs](https://www.youtube.com/channel/UCiSVf-UpLC9rRjAT1qRTW0g)... In one Video of his Vidoes he called the Infection the Mustard Virus so I made the Ketchup Virus :smile:
+The name of the Modpack was inspired by the Videos made by ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/q7JQT2PGL7wQmmp?file=/&fileId=168&x=1920&y=1080&a=true&etag=fae8042c885f36bcd36a8afc4515c4bc) [ForgeLabs](https://www.youtube.com/channel/UCiSVf-UpLC9rRjAT1qRTW0g)... In one Video of his Vidoes he called the Infection the Mustard Virus so I made the Ketchup Virus :smile:
 
 
 **![](http://93.186.198.97:8080/apps/files_sharing/publicpreview/tFm9zXZ99a5N6WN?file=/&fileId=164&x=1920&y=1080&a=true&etag=c883c0cb1c607bf038f840f2770c7e80) [Discord Link](http://discord.gg/N6JR4cbBzU)** |
