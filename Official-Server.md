@@ -20,7 +20,18 @@ The Official Server is already in the Server List when you download the Pack [he
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/2qEn8ZH8igiGAMS?file=/&fileId=437&x=1920&y=1080&a=true&etag=27a8e44a34f7521a713482fbadebc4af)
 
 # History
+## Timeline:
 **13.03.26** excuse_moo founded the MOOnited Steaks of aMOOrica (MSA) as Subfaction to the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Alliances:-Northern-Commonwealth-(NC))  ![](https://i.imgur.com/uU0tUxQ.png)
+## Alliances:
+# Northern Commonwealth (NC)
+![alt](https://i.imgur.com/IWTvph7.png)
+
+# Members
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/8d3RpXAz94c8Wdb?file=/&fileId=162&x=1920&y=1080&a=true&etag=7a8d0717223a1bd5501a74cf9e919b37) [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-excuse_moo)
+
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/jyaAkm8BLK27orx?file=/&fileId=181&x=1920&y=1080&a=true&etag=7896229c3bcca2a4112b8ccbafefda0b) [Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)
+
+![](https://i.imgur.com/uU0tUxQ.png) [Briefing: Alliances at War (Overview over the Main Factions](https://github.com/excusemoo1/ketchup_virus_2/wiki/Briefing:-Alliances-at-War))
 
 ## Members
 ### excuse_moo
