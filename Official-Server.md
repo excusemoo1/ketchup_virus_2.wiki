@@ -11,13 +11,13 @@ The Official Server is already in the Server List when you download the Pack [he
 ## Setup Loot Crates
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/QaPY9d793Bkk3RW?file=/&fileId=436&x=1920&y=1080&a=true&etag=ae58a979af384a3e45930f39740d1301)
 
-## Tier 1 Loot Box 
+### Tier 1 Loot Box 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/WqJQePyfn6szSMM?file=/&fileId=439&x=1920&y=1080&a=true&etag=87b68f4907f30726642bb423bec9ce83)
 
-## Tier 2 Loot Box
+### Tier 2 Loot Box
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/8bmAE4Ed4AdiLtB?file=/&fileId=438&x=1920&y=1080&a=true&etag=1f32d70b2de6306a7cdd615d9ee62856)
 
-## Tier 3 Loot Box
+### Tier 3 Loot Box
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/2qEn8ZH8igiGAMS?file=/&fileId=437&x=1920&y=1080&a=true&etag=27a8e44a34f7521a713482fbadebc4af)
 
 # History
