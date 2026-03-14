@@ -1,5 +1,3 @@
-Welcome to the Ketchup Virus_2 wiki!
-
 ![](https://i.imgur.com/LfVv0rS.png)
 **Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.**
 
