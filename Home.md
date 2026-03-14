@@ -12,6 +12,7 @@
 - Structures to Loot (![alt](https://i.imgur.com/5tMJUvi.png) [Abandoned Urban](https://www.curseforge.com/minecraft/mc-mods/abandoned-urban) and others)
 - Some Basic Technology (![alt](https://i.imgur.com/5tMJUvi.png) [Thermal Series](https://www.curseforge.com/minecraft/mc-mods/thermal-expansion) & ![alt](https://i.imgur.com/5tMJUvi.png) [Mekanism](https://www.curseforge.com/minecraft/mc-mods/mekanism))
 - A Basic Skill System (![alt](https://i.imgur.com/5tMJUvi.png) [Pufferfish Skills](https://www.curseforge.com/minecraft/mc-mods/puffish-skills))
+- A [Trash System](https://github.com/excusemoo1/ketchup_virus_2/wiki/Mods-&-Features#trash-system) for resource gathering (![alt](https://i.imgur.com/uU0tUxQ.png) [Ketchup Stuff](https://github.com/excusemoo1/ketchup_virus_2/wiki/Mods-&-Features#mod-ketchup-stuff))
 
 **![](https://i.imgur.com/65A1uZN.png) [Discord Link](http://discord.gg/N6JR4cbBzU)** |
 ![](https://i.imgur.com/uU0tUxQ.png) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
