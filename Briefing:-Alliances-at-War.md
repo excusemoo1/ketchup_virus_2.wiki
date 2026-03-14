@@ -12,4 +12,4 @@ was ultimately able to reclaim the land they prevouisly occupied and ruled with 
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Alliances:-Northern-Commonwealth-(NC))  ![](https://i.imgur.com/uU0tUxQ.png)
 
-![alt](https://i.imgur.com/DvDibqO.png) [Liberation Army of the People (LAP)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Alliances:-Liberation-Army-of-the-People-(LAP)) [](https://i.imgur.com/uU0tUxQ.png)
+![alt](https://i.imgur.com/DvDibqO.png) [Liberation Army of the People (LAP)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Alliances:-Liberation-Army-of-the-People-(LAP)) ![](https://i.imgur.com/uU0tUxQ.png)
