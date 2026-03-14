@@ -4,7 +4,9 @@ After 15 Years of cold war between the western ![alt](http://93.186.198.97:8080/
 
 **Factions** 
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mBm4RKYqGmeKRXB?file=/&fileId=169&x=1920&y=1080&a=true&etag=d3c31618252a84bafe9dc4d0357dd6e9) Defence Treaty Union (DTU) [Wiki]
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mBm4RKYqGmeKRXB?file=/&fileId=169&x=1920&y=1080&a=true&etag=d3c31618252a84bafe9dc4d0357dd6e9) Defence Treaty Union (DTU) [[Wiki](![](https://i.imgur.com/uU0tUxQ.png) [Factions Overview](https://github.com/excusemoo1/ketchup_virus_2/wiki/Briefing:-Factions)
+
+https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))]
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/K4tHwFjb5NEmqLf?file=/&fileId=171&x=1920&y=1080&a=true&etag=d5df6db00c76c9dc1e8d3683c037d9aal) Red United Fron (RUF) [Wiki]
 
