@@ -36,16 +36,14 @@ After 15 Years of cold war between the western ![alt](http://93.186.198.97:8080/
 ### Northern Commonwealth (NC)
 ![alt](https://i.imgur.com/IWTvph7.png)
 
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/8d3RpXAz94c8Wdb?file=/&fileId=162&x=1920&y=1080&a=true&etag=7a8d0717223a1bd5501a74cf9e919b37) **excuse_moo**
+![](https://i.imgur.com/IyUy38S.png) **excuse_moo** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
 
 excuse_moo is the sole Developer of the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/ctAWHKRkT5EgWdy?file=/&fileId=178&x=1920&y=1080&a=true&etag=a316947c166a975ce0b8f6bb38d4ddab) [Ketchup Virus 2 Pack](https://github.com/excusemoo1/ketchup_virus_2/wiki) and the Owner of the ![alt](https://i.imgur.com/7VGwAAb.png) **[Official Server](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server)**
 
 He is the founder of the MOOnited Steaks of aMOOrica (Faction on the Server) and part of the He is part of the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) 
 Currently he builds the East West Highway from Oil FIelds in the East of the of the MOOnited Steaks of aMOOrica Main Island to Magenta Base (idk what the actual name is)in the West.
 
-![](https://i.imgur.com/IyUy38S.png) **excuse_moo** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
-
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/jyaAkm8BLK27orx?file=/&fileId=181&x=1920&y=1080&a=true&etag=7896229c3bcca2a4112b8ccbafefda0b) **Magenta_Two** 
+![](https://i.imgur.com/J5DR4rk.png)  **Magenta_Two** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]** 
 
 
 Magenta_Two is an Admin on the ![alt](https://i.imgur.com/7VGwAAb.png) **[Official Server](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server)**. He is also a Streamer and Youtube Creator and sometimes he does make Vidoes about the Server. For example he made a Video about the Chaos Event we made, which you can find  ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/q7JQT2PGL7wQmmp?file=/&fileId=168&x=1920&y=1080&a=true&etag=fae8042c885f36bcd36a8afc4515c4bc) [here](https://www.youtube.com/watch?v=RR_eBco8hqg)
@@ -53,8 +51,6 @@ Magenta_Two is an Admin on the ![alt](https://i.imgur.com/7VGwAAb.png) **[Offici
 He is part of the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) 
 
 He built large parts of the Road System on the Server and is currently installing Light on our Road Network.
-
-![](https://i.imgur.com/J5DR4rk.png)  **Magenta_Two** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
 
 ### Red United Front (RUF)
 ![alt](https://i.imgur.com/9coIIRZ.png)
