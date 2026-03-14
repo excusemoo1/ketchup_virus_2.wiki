@@ -5,3 +5,5 @@ excuse_moo is the sole Developer of the ![alt](http://93.186.198.97:8080/apps/fi
 He is the founder of the MOOnited Steaks of aMOOrica (Faction on the Server) and Part of the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Alliances:-Northern-Commonwealth-(NC))  ![](https://i.imgur.com/uU0tUxQ.png)
 
 Currently he builds the East West Highway from Oil FIelds in the East of the of the MOOnited Steaks of aMOOrica Main Island to Magenta Base (idk what the actual name is)in the West.
+
+![](https://i.imgur.com/IyUy38S.png) **excuse_moo** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
