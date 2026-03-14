@@ -4,12 +4,12 @@ Welcome to the Ketchup Virus_2 wiki!
 Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.
 
 **Features of the Packs are...**
-- Horde Events ([The Hordes](https://www.curseforge.com/minecraft/mc-mods/the-hordes), [Mebahel's Zombie Horde](https://www.curseforge.com/minecraft/mc-mods/mebahels-zombie-horde)  [Undead Nights - Zombie Horde Nights](https://www.curseforge.com/minecraft/mc-mods/undead-nights))
-- Thirst a System (Tough as Nails)
-- Healing only with Medical Equipment (Rough Tweaks)
-- Firearms (TacZ)
-- Tanks and Military Equipment) (Superb Warfare and others)
-- Loads of Melee Weapons (Apocalypse now and others)
+- Horde Events ([The Hordes](https://www.curseforge.com/minecraft/mc-mods/the-hordes), [Mebahel's Zombie Horde](https://www.curseforge.com/minecraft/mc-mods/mebahels-zombie-horde) & [Undead Nights - Zombie Horde Nights](https://www.curseforge.com/minecraft/mc-mods/undead-nights))
+- Thirst and Body Temperature System ([Tough as Nails](https://www.curseforge.com/minecraft/mc-mods/tough-as-nails))
+- Healing only with Medical Equipment ([Rough Tweaks Revamped](https://www.curseforge.com/minecraft/mc-mods/rough-tweaks-revamped))
+- Firearms ([[TaCZ] Timeless and Classics Zero Guns](https://www.curseforge.com/minecraft/mc-mods/timeless-and-classics-zero)) with a lot of Addons
+- Tanks and Military Equipment) ([[SBW] Superb Warfare](https://www.curseforge.com/minecraft/mc-mods/superb-warfare) with a lot of Addons & [Immersive Vehicles](https://www.curseforge.com/minecraft/mc-mods/minecraft-transport-simulator) with a lot of Addons)
+- Loads of Melee Weapons ([Apocalypse Now - Post Apocalyptic Arsenal](https://www.curseforge.com/minecraft/mc-mods/apocalypse-now), [Ketchup Stuff](https://github.com/excusemoo1/ketchup_virus_2/wiki/Ketchup-Stuff) and others)
 - Proximity Chat (Simple Voice Chat)
 - Structures to Loot (Abandoned Urban and others)
 - Some Basic Technology (Thermal Series & Mekanism)
