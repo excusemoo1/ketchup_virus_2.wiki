@@ -6,7 +6,8 @@ The Official Server is already in the Server List when you download the Pack [he
 **The Server is located in a Server Center in Germany and hosted by [Gamed.de](https://gameserver.gamed.de/)** 
 
 # Loot Crates
-## Setup: Loot Crates at Spawn
+## Loot Crates at Spawn: 
+**Location -16 65 -12**
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/QaPY9d793Bkk3RW?file=/&fileId=436&x=1920&y=1080&a=true&etag=ae58a979af384a3e45930f39740d1301)
 
 ### ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/m8YATxXCQJbxSmJ?file=/&fileId=434&x=1920&y=1080&a=true&etag=fad7a849b9febcdec27d826b9c8c45fe) Tier 1 Key  **(Buyable in the Adminshop for $ 499,99)**
