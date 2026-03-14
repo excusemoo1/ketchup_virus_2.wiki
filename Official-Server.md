@@ -29,7 +29,8 @@ The Official Server is already in the Server List when you download the Pack [he
 
 ### Northern Commonwealth (NC)
 ![alt](https://i.imgur.com/IWTvph7.png)
-# Red United Front (RUF)
+
+### Red United Front (RUF)
 ![alt](https://i.imgur.com/9coIIRZ.png)
 
 ## Server Members:
