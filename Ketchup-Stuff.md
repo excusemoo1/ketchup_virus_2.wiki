@@ -1,5 +1,5 @@
-# # Ketchup World Mod
-Ketchup Stuff is a mod by excuse_moo. It was created with [MCreator](https://mcreator.net/) for the Minecraft Version 1.20.1. It adds a whole bunch of Stuff to the Game. 
+# # Ketchup Stuff Mod
+Ketchup Stuff is a mod by excuse_moo. It was created with [MCreator](https://mcreator.net/) for the Minecraft Version 1.20.1. It adds a whole bunch of Stuff to the Game. I created this Mod to Add Items
 
 **Like:**
 - **A Wasteland Biome** (Desolate Wasteland with only the stems of trees standing)
