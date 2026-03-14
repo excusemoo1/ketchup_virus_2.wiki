@@ -1,1 +1,29 @@
 Welcome to the ketchup_virus_2 wiki!
+
+![](https://i.imgur.com/LfVv0rS.png)
+Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.
+
+**Features of the Packs are...**
+- Thirst a System (Tough as Nails)
+- Healing only with Medical Equipment (Rough Tweaks)
+- Firearms (TacZ)
+- Tanks and Military Equipment) (Superb Warfare and others)
+- Loads of Melee Weapons (Apocalypse now and others)
+- Proximity Chat (Simple Voice Chat)
+- Structures to Loot (Abandoned Urban and others)
+- Some Basic Technology (Thermal Series & Mekanism)
+- A Basic Skill System (Pufferfish Skills)
+- Some Items I added are a bit cursed
+- and some more
+
+The name comes from the Videos by ForgeLabs... In one Video he called it the Mustard Virus so I made the Ketchup Virus :smile:
+
+This is here mainly because I want to play this with my friend and they complained about it being so annoying to always import the new Version into Curseforge. I can't upload it there because I also use Mods from Modrinth and they wouldn't accept that so I Uploaded it here for ease of use for my friends
+
+**![](https://i.imgur.com/5tJJBK7.png) [Discord Link](http://discord.gg/N6JR4cbBzU)** |
+![](https://i.imgur.com/UDcPLOe.png) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
+![](https://i.imgur.com/UDcPLOe.png)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)**
+
+![](https://i.imgur.com/SToFwvK.png) **excuse_moo** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
+
+![](https://i.imgur.com/yMpfojA.png)  **Magenta_Two** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
