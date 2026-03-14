@@ -22,7 +22,7 @@ This is here mainly because I want to play this with my friend and they complain
 
 **![](http://93.186.198.97:8080/apps/files_sharing/publicpreview/tFm9zXZ99a5N6WN?file=/&fileId=164&x=1920&y=1080&a=true&etag=c883c0cb1c607bf038f840f2770c7e80) [Discord Link](http://discord.gg/N6JR4cbBzU)** |
 ![](http://93.186.198.97:8080/apps/files_sharing/publicpreview/qXGJ3tAwgJ3LZaE?file=/&fileId=165&x=1920&y=1080&a=true&etag=d69a7f2e0df5e76c7743d09c624955cb) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
-![](http://93.186.198.97:8080/apps/files_sharing/publicpreview/qXGJ3tAwgJ3LZaE?file=/&fileId=165&x=1920&y=1080&a=true&etag=d69a7f2e0df5e76c7743d09c624955cb)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | **[Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)]**
+![](http://93.186.198.97:8080/apps/files_sharing/publicpreview/qXGJ3tAwgJ3LZaE?file=/&fileId=165&x=1920&y=1080&a=true&etag=d69a7f2e0df5e76c7743d09c624955cb)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | ![https://www.technicpack.net/modpack/ketchup-virus-2.2010473](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6GEbJsrzbXTGcLF?file=/&fileId=160&x=1920&y=1080&a=true&etag=46d3c45af537e7647956ac1ef3a468eb) **Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)]**
 
 ![](https://i.imgur.com/SToFwvK.png) **excuse_moo** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
 
