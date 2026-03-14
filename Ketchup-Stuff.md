@@ -1,5 +1,5 @@
 # # Ketchup Stuff Mod
-Ketchup Stuff is a mod by excuse_moo. It was created using [MCreator](https://mcreator.net/) for Minecraft Forge 1.20.1. It adds a whole bunch of Stuff to the Game. I created this Mod to add items I needed for my Modpack ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/4QdRDrbqxgZFcxX?file=/&fileId=159&x=1920&y=1080&a=true&etag=ffbaaca03bae426739c0f1ab4a5d0508)[Ketchup Virus 2](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)
+Ketchup Stuff is a mod by excuse_moo. It was created using [MCreator](https://mcreator.net/) for Minecraft Forge 1.20.1. It adds a whole bunch of Stuff to the Game. I created this Mod to add items I needed for my Modpack ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6GEbJsrzbXTGcLF?file=/&fileId=160&x=1920&y=1080&a=true&etag=46d3c45af537e7647956ac1ef3a468eb)[Ketchup Virus 2](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)
 
 **Like:**
 - **A Wasteland Biome** (Desolate Wasteland with only the stems of trees standing)
