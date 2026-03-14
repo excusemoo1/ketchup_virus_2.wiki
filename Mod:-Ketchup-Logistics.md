@@ -7,4 +7,4 @@ This Mods adds Storage Crates which you sell in the AdminShop for easier handlin
 
 **Download Ketchup Logistics from the KetchupCloud**
 
-![alt](http://93.186.198.97:8080/s/EMaQN7b7d5PKggg)[Download](http://93.186.198.97:8080/s/MP7ziYQzZCbzoos)
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/NpXS4Xo6zAKFDkL?file=/&fileId=163&x=1920&y=1080&a=true&etag=a091a892ecfee3cce70543f90d84a3da)[Download](http://93.186.198.97:8080/s/MP7ziYQzZCbzoos)
