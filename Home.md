@@ -15,10 +15,7 @@
 
 **![](https://i.imgur.com/65A1uZN.png) [Discord Link](http://discord.gg/N6JR4cbBzU)** |
 ![](https://i.imgur.com/uU0tUxQ.png) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
-![](https://i.imgur.com/uU0tUxQ.png)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | ![alt](https://i.imgur.com/w5sXeRf.png) **[Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)**
-
-**Official Server**
-![alt](https://i.imgur.com/7VGwAAb.png) [Official Server](TBA)
+![](https://i.imgur.com/uU0tUxQ.png)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | ![alt](https://i.imgur.com/w5sXeRf.png) **[Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)** | ![alt](https://i.imgur.com/7VGwAAb.png) [Official Server](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server)
 
 
 **Content:**
