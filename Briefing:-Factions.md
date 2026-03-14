@@ -10,4 +10,4 @@ After 15 Years of cold war between the western ![alt](http://93.186.198.97:8080/
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Northern-Commonwealth-(NC)) | ![](https://i.imgur.com/uU0tUxQ.png)
 
-![alt](https://i.imgur.com/DvDibqO.png) Liberation Army of the People (LAP) | ![](https://i.imgur.com/uU0tUxQ.png) [Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Defence-Treaty-Union-(DTU))
+![alt](https://i.imgur.com/DvDibqO.png) [Liberation Army of the People (LAP)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Faction:-Liberation-Army-of-the-People-(LAP)) | ![](https://i.imgur.com/uU0tUxQ.png)
