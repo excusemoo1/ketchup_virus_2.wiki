@@ -30,16 +30,6 @@ The Official Server is already in the Server List when you download the Pack [he
 ### Northern Commonwealth (NC)
 ![alt](https://i.imgur.com/IWTvph7.png)
 
-### Red United Front (RUF)
-![alt](https://i.imgur.com/9coIIRZ.png)
-
-## Server Members:
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/8d3RpXAz94c8Wdb?file=/&fileId=162&x=1920&y=1080&a=true&etag=7a8d0717223a1bd5501a74cf9e919b37) [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-excuse_moo)
-
-![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/jyaAkm8BLK27orx?file=/&fileId=181&x=1920&y=1080&a=true&etag=7896229c3bcca2a4112b8ccbafefda0b) [Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)
-
-![](https://i.imgur.com/uU0tUxQ.png) [Briefing: Alliances at War (Overview over the Main Factions](https://github.com/excusemoo1/ketchup_virus_2/wiki/Briefing:-Alliances-at-War))
-
 ### excuse_moo
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/mSPB2QiNR6MZNgS?file=/&fileId=179&x=1920&y=1080&a=true&etag=4d939607dc844118e28f4b4463c5f7f4)
 
@@ -61,6 +51,9 @@ He is part of the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicprev
 He built large parts of the Road System on the Server and is currently installing Light on our Road Network.
 
 ![](https://i.imgur.com/J5DR4rk.png)  **Magenta_Two** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
+
+### Red United Front (RUF)
+![alt](https://i.imgur.com/9coIIRZ.png)
 
 ## Timeline:
 **13.03.26** excuse_moo founded the MOOnited Steaks of aMOOrica (MSA) as Subfaction to the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Alliances:-Northern-Commonwealth-(NC))  ![](https://i.imgur.com/uU0tUxQ.png)
