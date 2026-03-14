@@ -4,7 +4,7 @@ Welcome to the Ketchup Virus_2 wiki!
 Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.
 
 **Features of the Packs are...**
-- Horde Events (The Hordes, Mebahel's Zombie Horde & Undead Nights - Zombie Horde Nights )
+- Horde Events (The Hordes, Mebahel's [Zombie Horde & Undead Nights - Zombie Horde Nights](https://www.curseforge.com/minecraft/mc-mods/undead-nights))
 - Thirst a System (Tough as Nails)
 - Healing only with Medical Equipment (Rough Tweaks)
 - Firearms (TacZ)
