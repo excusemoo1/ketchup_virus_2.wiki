@@ -20,6 +20,6 @@
 
 **Content:**
 
-![](https://i.imgur.com/IyUy38S.png) **![](https://i.imgur.com/uU0tUxQ.png)  **[excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-excuse_moo)** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
+![](https://i.imgur.com/IyUy38S.png) **[excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-excuse_moo)** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
 
-![](https://i.imgur.com/J5DR4rk.png)  **![](https://i.imgur.com/IyUy38S.png) **![](https://i.imgur.com/uU0tUxQ.png)  **[Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)**** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
+![](https://i.imgur.com/J5DR4rk.png) **[Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)**** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
