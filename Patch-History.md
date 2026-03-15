@@ -25,7 +25,7 @@
 - **Added:** Warfare Wings
 - **Added:** Project Red Mods
 - **Added:** Wicked´s AcidBomb
-- **Added:** Ketchup Logistics *(#See Below)*
+- **Added:** Ketchup Logistics *([#See here](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#ketchup-logistics))*
 - **Updated:** Sophisticated Core
 - **Updated:** Sophisticated Backpacks
 - **Updated:** Simply Tents
@@ -51,8 +51,8 @@
 - **Updated:** Cupboard
 - **Updated:** Zombie Siege (LootTables) TacZ
 - **Updated:** CAS: Air support
-- **Updated:** Ketchup Stuff *(#See Below)*
-- **Updated:** Ketchup World *(#See Below)*
+- **Updated:** Ketchup Stuff *([#See Here](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#ketchup-stuff))*
+- **Updated:** Ketchup World *([#See Here](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#ketchup-world))*
 - **Deactivated:** Inventory Essentials
 - **Deactivated:** Equipment Compare [Neo/Forge]
 - **Deactivated:** Immersive UI
