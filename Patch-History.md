@@ -92,3 +92,6 @@ _
 - **Loot:** Added some Stuff to the Mission Accomplished Loot Table
 - **Shop:** Made some of the new Items Buyable
 - **Shop:** Rebalanced some prices in the Shop
+_
+## **SCRIPTS:**
+- **Fixed:** The Discord Bot now works again (It#s a Bridge between the Minecraft and Discord Server)
