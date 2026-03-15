@@ -1,4 +1,4 @@
-# **15.03.26** **__Ketchup Virus 2 v3.10__**
+# **15.03.26** | **__Ketchup Virus 2 v3.10__**
 
 ## **MODS:**
 - **Added:** Zone Conquest: Tactical Battles
