@@ -93,5 +93,5 @@ _
 - **Shop:** Made some of the new Items Buyable
 - **Shop:** Rebalanced some prices in the Shop
 _
-## **SCRIPTS:**
+## **OFFICIAL SERVER:**
 - **Fixed:** The Discord Bot now works again (It#s a Bridge between the Minecraft and Discord Server)
