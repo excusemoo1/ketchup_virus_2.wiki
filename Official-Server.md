@@ -67,7 +67,9 @@ He built large parts of the Road System on the Server and is currently installin
 
 ## Timeline:
 ### **28.02.26** | **First Chaos Event of the Season**
-We did a Chaos Event on the Server, which we want to do at the end of each month. It includes the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a)  [Epic Siege Mod](https://www.curseforge.com/minecraft/mc-mods/epic-siege-mod). ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/q7JQT2PGL7wQmmp?file=/&fileId=168&x=1920&y=1080&a=true&etag=fae8042c885f36bcd36a8afc4515c4bc) [Here is a Video of the Event from Magenta_Twos Perspective](https://www.youtube.com/watch?v=RR_eBco8hqg).
+We did the first Chaos Event of the Season on the 28.02.26. **Magenta_Two** and **excuse_moo** defended the Base of Magenta against hordes and hordes of Zombies and other Mobs. We were well prepared for this... well **excuse_moo** was. The Mobs bombed huge holes in the Ground arround the Base of **Magenta_Two** but we successfully defendeded the Main Compound. [Here is a Video of the Event from Magenta_Twos Perspective](https://www.youtube.com/watch?v=RR_eBco8hqg).
+
+We want to do Chaos Events every Month now. at the End of the Month. It includes the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/Cf8nACswnXdTTay?file=/&fileId=167&x=1920&y=1080&a=true&etag=27214ad19106ced773de5c916e35393a)  [Epic Siege Mod](https://www.curseforge.com/minecraft/mc-mods/epic-siege-mod). ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/q7JQT2PGL7wQmmp?file=/&fileId=168&x=1920&y=1080&a=true&etag=fae8042c885f36bcd36a8afc4515c4bc), which is pretty chaotic at times 
 
 ### **13.03.26** | **MOOnited Steaks of aMOOrica (MSA)**
 excuse_moo founded the MOOnited Steaks of aMOOrica (MSA) as Subfaction to the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) 
