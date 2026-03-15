@@ -24,3 +24,7 @@
 ![](https://i.imgur.com/IyUy38S.png) **[excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-excuse_moo)** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
 
 ![](https://i.imgur.com/J5DR4rk.png) **[Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
+
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/NMHKddykSMSjqtw?file=/&fileId=544&x=1920&y=1080&a=true&etag=9c6ecf2c2704bf4ea35767568f4e0007)
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6QtL7KFqNnCfH97?file=/&fileId=546&x=1920&y=1080&a=true&etag=024af6845b3aa8340cc4f5b3098f0009)
+![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/itd4PxZY5834TLy?file=/&fileId=545&x=1920&y=1080&a=true&etag=c141757372d3bd95818263f7f4be679f)
