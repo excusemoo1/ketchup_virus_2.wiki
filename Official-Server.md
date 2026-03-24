@@ -76,3 +76,6 @@ excuse_moo founded the MOOnited Steaks of aMOOrica (MSA) as Subfaction to the ![
 
 ### **15.03.26** | **Patch 3.10 is now on the Server**
 Patch 3.10 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#150326--ketchup-virus-2-v310))
+
+### **24.03.26** | Patch 3.11 is now on the Server 
+Patch 3.11 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#240326--ketchup-virus-2-v311))
