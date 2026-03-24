@@ -99,7 +99,6 @@ _
 # **24.03.26** | **__Ketchup Virus 2 v3.11__**
 
 ## **MODS:**
-- **Added:** Shrapnel Explosions Overhaul: Lethal Environment Update
 - **Added:** Growthcraft Community Edition
 - **Added:** Chisels & Bits - For Forge
 - **Added:** MTR: JCM
@@ -123,7 +122,6 @@ _
 - **Added:** Progressive Mob Wave Activations - PMWA - Day/trigger-based control of mob spawning!
 - **Added:** Alex's Caves: Enriched
 - **Added:** Immersive Railroading (yes I found version)
-- **Added:** Bodycam
 - **Updated:** Warium Integrations
 - **Updated:** Sophisticated Backpacks
 - **Updated:** CraftTweaker
