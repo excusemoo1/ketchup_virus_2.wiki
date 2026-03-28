@@ -156,3 +156,68 @@ _
 
 ## **OFFICIAL SERVER:**
 -
+
+# **28.03.26** | **__Ketchup Virus 2 v3.12 - The Create Upgrade__**
+
+## **MODS:**
+- **Added:** Cyclic
+- **Added:** Butchery
+- **Added:** Cannibal Conundrum
+- **Added:** Create + Addons
+- **Added:** Factory Blocks [Forge/Fabric/NeoForge]
+- **Added:** Chisel Reborn [Forge/Fabric/NeoForge]
+- **Added:** Farmer's Delight
+- **Added:** Nirvana
+- **Added:** Cyclic
+- **Updated:** Ketchup World (See Below)
+- **Updated:** Ketchup Stuff (See Below)
+- **Updated:** Essential Mod
+- **Updated:** LDLib
+- **Updated:** Entity Culling Fabric/Forge
+- **Updated:** [EMF] Entity Model Features [Fabric & Forge]
+- **Updated:** [ETF] Entity Texture Features - [Fabric & Forge]
+- **Updated:** Apocalypse Structures: Radio Towers and Airdrops
+- **Updated:** Simple Voice Chat
+- **Updated:** Recon Omega: Military Armor
+- **Updated:** Not Enough Animations
+- **Updated:** Skin Layers 3D
+
+### **KETCHUP STUFF** 
+- **Added:** Added Magenta_Two as an Entity
+- **Added:** Added the russian Korobeiniki Song as a Music Disc
+- **Added:** Added a Loot Table for all the Trash Scraps
+- **Added:** Added two commands to summon the excuse_moo and the Magenta_Two Entity
+- **Added:** Added a few new Medals to earn
+- **Added:** Added a Burnable Trash Block
+- **Added:** Added Plan D from Fallout
+- **Added:** Added a lot of Melee Weapons from the Weapons of the Apocalypse mod (1.12.2) into the mod cause they are really cool
+- **Changed:** Changed the Version of The European Anthem (Ode of Joy by Beethoven)
+- **Changed:** Changed the Skin of the excuse_moo Entity to my current Skin
+- **Changed:** Changed the Texture of the NCO Sword
+
+### **KETCHUP WORLD:**
+- **Added** Added some Burgers
+
+### **CONFIGS**
+- **Changed:** Tools now break again if they hit 0 Durability **(#1)**
+
+**(#1)** Be careful your tools now break again, when they hit 0 Durability. But in some cases it blocks automation if you have a broken Tool in the Slot so I changed it so Tools now break again.
+
+## **SCRIPTS:**
+- **Added:** Made the Burgers I added buyable
+- **Added:** Added a Furnace recipe for the Plastic Bag
+- **Added:** Added a Burnable Garbage Block as a Fuel
+- **Added:** Added a few Fluids for the production of Fertilizer
+- **Added:** Added recipes for the production of Fertilizer
+- **Added:** Added Synthetic Fuel as a Fluid
+- **Added:** Added recipes to create and use Synthetic Fuel
+- **Added:** Added a new Natural Gas Fluid (Because the KubeJS fluids are more compatible than the one from MCreator)
+- **Added:** Added a recipe to dissolve the Ketechup Stuff Compost Block into Compost, which you can use as a Fertilizer
+- **Added:** Added a Plastic recipe using the newly added Snthetic Fuel
+- **Added:** Added a maschine recipe for the Frankenfurter Wurst
+- **Fixed:** Fixed some stuff for the Adminshop
+- **Changed:** Changed the recipe for the Basic Processor to an Assembler recipe
+
+
+## **OFFICIAL SERVER:**
+-
