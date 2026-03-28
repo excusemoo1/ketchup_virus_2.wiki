@@ -157,7 +157,7 @@ _
 ## **OFFICIAL SERVER:**
 -
 
-# **28.03.26** | **__Ketchup Virus 2 v3.12 - The Create Upgrade__**
+# **28.03.26** | **__Ketchup Virus 2 v3.12 - The Create Update__**
 
 ## **MODS:**
 - **Added:** Cyclic
