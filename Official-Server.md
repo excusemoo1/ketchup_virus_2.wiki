@@ -79,3 +79,7 @@ Patch 3.10 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchno
 
 ### **24.03.26** | Patch 3.11 is now on the Server 
 Patch 3.11 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#240326--ketchup-virus-2-v311))
+
+### **05.04.26** | **TEPCOW Nuclear Power Plant in Moo York**
+[excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) founded the TEPCOW Nuclear Power Plant in Moo York City. He built the first Mekanism Fission Reactor on the Server. The Powerplant also has a Turbine and an Induction Matrix. 
+![alt](https://i.imgur.com/f29R0YF.png)
