@@ -2,7 +2,7 @@
 The Official Server is already in the Server List when you download the Pack [here](https://www.technicpack.net/modpack/ketchup-virus-2.2010473) (via [Technic Launcher](https://www.technicpack.net/download))
 
 **The Adress is:** 93.186.198.97:25565
-
+![alt](https://i.imgur.com/MSYSTxs.png)
 **The Server is located in a Server Center in Germany and hosted by [Gamed.de](https://gameserver.gamed.de/)** 
 
 # Loot Crates
