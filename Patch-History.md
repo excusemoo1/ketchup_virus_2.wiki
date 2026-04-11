@@ -293,7 +293,6 @@ _
 - **Added:** AEInfinityBooster
 - **Added:** Motion Capture
 - **Added:** Customizable Documents & Identification
-- **Added:** Paradigm
 - **Added:** Expanded AE
 - **Added:** Immersive Geology
 - **Added:** Crypto
