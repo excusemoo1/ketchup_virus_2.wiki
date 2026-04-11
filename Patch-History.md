@@ -287,4 +287,102 @@ _
 ## **OFFICIAL SERVER:**
 -
 
+# **28.03.26** | **__Ketchup Virus 2 v3.13 - The Server Side Update__**
+
+## **MODS:**
+- **Added:** AEInfinityBooster
+- **Added:** Motion Capture
+- **Added:** Customizable Documents & Identification
+- **Added:** Paradigm
+- **Added:** MREs
+- **Added:** Expanded AE
+- **Added:** Immersive Geology
+- **Added:** Zombie Apocalypse Core [ZAC]
+- **Added:** StockMarket
+- **Added:** Crypto
+- **Added:** Visual Recipe Editor
+- **Added:** Create: Fuel Motor
+- **Added:** CustomNPCs-Unofficial
+- **Added:** mclo.gs
+- **Added:** squaremap
+- **Added:** Cyberspace
+- **Added:** Unlocked Typing
+- **Added:** ME-Beam-Former
+- **Added:** Essentials Commands
+- **Added:** LuckPerms
+- **Added:** AE2 Web Integration
+- **Added:** Paradigm
+- **Added:** Immersive Geology
+- **Added:** Zombie Apocalypse Core [ZAC]
+- **Added:** Stock Market
+- **Added:** Zombies improved!
+- **Added:** Germanium
+- **Added:** Some Mekanism Addon Mods
+- **Updated:** Advanced Loot Info
+- **Updated:** SeasonHud
+- **Updated:** CAPS_Awim - TACTICAL_GEAR
+- **Updated:** Sophisticated Storage
+- **Updated:** Chat Heads
+- **Updated:** Sophisticated Storage Create Integration
+- **Updated:** CB Multipart
+- **Updated:** Crazy AE2 Addons
+- **Updated:** Mebahel's Zombie Horde
+- **Updated:** [EMF] Entity Model Features [Fabric & Forge]
+- **Updated:** Wavey Capes
+- **Updated:** Tax Free Levels
+- **Updated:** Sophisticated Backpacks
+- **Updated:** DragN's Valiant Vehicles!
+- **Updated:** Butchery
+- **Updated:** Immersive Flight Simulator [IFS] - Immersive Vehicles content pack
+- **Updated:** Simply Tents
+- **Updated:** Essential Apocalypse
+- **Updated:** Packet Fixer
+- **Updated:** Simple Voice Chat
+- **Updated:** Iron Furnaces
+- **Updated:** AdminVanish [Forge]
+- **Updated:** FTB Quests (NeoForge)
+- **Updated:** Sophisticated Core
+- **Updated:** [IV/MTS] P:WIC [Project: World in Conflict]
+- **Updated:** Skin Layers 3D
+- **Updated:** Cyberware: Reforged
+- **Updated:** Only Hammers And Excavators
+- **Updated:** Ketchup Stuff **(#See Below)**
+- **Removed:** Removed a lot of mods. **(#1)**
+- **Removed:** Removed a lot of deactivated mods, we don't really need.
+
+**(#1)** I Removed a lot of Mods we don't really interact with that often. And we don't need, for example, 10 Different Night Vision Goggles
+
+
+### **KETCHUP STUFF** 
+- **Added:** Added 2 USB-Sticks for Events
+- **Added:** Added Hardened Dried Sand
+- **Added:** Added PVC in the 16 Minecraft Colors
+- **Added:** Added Fluids and Items for the production of Carbon Fibers
+- **Changed:** Changed the rarity of a few Items
+
+### **KETCHUP WORLD:**
+- 
+
+### **CONFIGS**
+- **Changed:** Changed the Config for the Orbital Rail Gun
+
+## **SCRIPTS:**
+- **Added:** The Compressed Burnable Trash Block is now actually Burnable
+- **Added:** Added Machine Recipes for the Bacterium Mod
+- **Added:** Readded the Plastic Bottle to Plastic recipe
+- **Added:** Added a Tooltip for the Banana I added
+- **Added:** Added recipes to remove the Storage Component from most Cells (AE2)
+- **Added:** A System to crate Blue Stuff without Create
+- **Added:** Added a Cement System (For Create and crafting)
+- **Added:** Reworked Parts of the Recycling System
+- **Added:** Added a color system to PVC
+- **Changed:** You know recieve more Trash Piles mining Dirt with specific tools
+- **Changed:** Changed the Copper Wires I used in the Scripts to a Tag and added the Copper Wires I used before to the Tag
+- **Changed:** Changed the Processor System for the Processors I created
+- **Changed:** Changed the recipe for Reinforced Concrete and added new ones
+
+## **OFFICIAL SERVER:**
+- **Added:** Added some Server Side Mods so it looks a bit more professional
+
+![alt](https://i.imgur.com/MSYSTxs.png)
 
