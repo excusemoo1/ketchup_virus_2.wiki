@@ -287,7 +287,7 @@ _
 ## **OFFICIAL SERVER:**
 -
 
-# **28.03.26** | **__Ketchup Virus 2 v3.13 - The Server Side Update__**
+# **11.04.26** | **__Ketchup Virus 2 v3.13 - The Server Side Update__**
 
 ## **MODS:**
 - **Added:** AEInfinityBooster
