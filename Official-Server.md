@@ -80,7 +80,7 @@ Patch 3.10 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchno
 ### **24.03.26** | **__S3.11__** is now on the Server 
 Patch 3.11 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#240326--ketchup-virus-2-v311))
 
-### **28.03.26** | **__S3.12__** - The Create Update__**
+### **28.03.26** | **__S3.12__** - **The Create Update**
 Patch 3.12-1 | The Create Update was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#280326--ketchup-virus-2-v312---the-create-upgrade))
 
 
@@ -91,4 +91,5 @@ Patch 3.12-1 | The Create Update was Uploaded to the Server by the Owner **excus
 ### **__11.04.26 | **__S3.13__** - The Server Side Update__**
 [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) uploaded [Patch S3.13](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#110426--ketchup-virus-2-v313---the-server-side-update) onto the Server 
 
-### **13.04.26** | 
+### **13.04.26** | **__S3.13/1__** is now on the Server**
+**__S3.13/1__** is just a Small Script Update to add some missing recipes. See the Patchnotes [here](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#mid-patch-script-changes-only-on-the-official-server-right-now)
