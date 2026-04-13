@@ -74,7 +74,7 @@ We want to do Chaos Events every Month now. at the End of the Month. It includes
 ### **13.03.26** | **MOOnited Steaks of aMOOrica (MSA)**
 excuse_moo founded the MOOnited Steaks of aMOOrica (MSA) as Subfaction to the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) 
 
-### **15.03.26** | **__S3.10__** is now on the Server**
+### **15.03.26** | **__S3.10__** **is now on the Server**
 Patch 3.10 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#150326--ketchup-virus-2-v310))
 
 ### **24.03.26** | **__S3.11__** is now on the Server 
