@@ -374,6 +374,14 @@ _
 - **Changed:** Changed the Processor System for the Processors I created
 - **Changed:** Changed the recipe for Reinforced Concrete and added new ones
 
+### Mid Patch Script Changes (Only On the Official Server right now)
+- **Added:** Added a Crusher recipe for some Trash Items (Ketchup Stuff)
+- **Added:** Added a recipe for the Frankenfurter Sausage (Ketchup Stuff) using Meat Scraps (Butchery)
+- **Added:** Added a recipe for the Empty Cement Bag (Ketchup Stuff)
+- **Added:** Added a Crusher recipe for the Limestone Sand (Create) for the production of Cement
+- **Added:** Added a few Dreck Burger Items to the Shop
+
+
 ## **OFFICIAL SERVER:**
 - **Added:** Added some Server Side Mods so it looks a bit more professional
 
