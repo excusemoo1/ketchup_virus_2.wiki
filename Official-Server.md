@@ -74,13 +74,13 @@ We want to do Chaos Events every Month now. at the End of the Month. It includes
 ### **13.03.26** | **MOOnited Steaks of aMOOrica (MSA)**
 excuse_moo founded the MOOnited Steaks of aMOOrica (MSA) as Subfaction to the ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/nHwFqNL7Bqezboc?file=/&fileId=172&x=1920&y=1080&a=true&etag=8cab6ff1f93ab5c61f979ce9e9ac603b) [Northern Commonwealth (NC)](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) 
 
-### **15.03.26** | **Patch 3.10 is now on the Server**
+### **15.03.26** | **__S3.10__** is now on the Server**
 Patch 3.10 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#150326--ketchup-virus-2-v310))
 
-### **24.03.26** | Patch 3.11 is now on the Server 
+### **24.03.26** | **__S3.11__** is now on the Server 
 Patch 3.11 was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#240326--ketchup-virus-2-v311))
 
-### **28.03.26** | **__Ketchup Virus 2 v3.12 - The Create Update__**
+### **28.03.26** | **__S3.12__** - The Create Update__**
 Patch 3.12-1 | The Create Update was Uploaded to the Server by the Owner **excuse_moo** ([Full Patchnotes](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#280326--ketchup-virus-2-v312---the-create-upgrade))
 
 
@@ -88,5 +88,7 @@ Patch 3.12-1 | The Create Update was Uploaded to the Server by the Owner **excus
 [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) founded the TEPCOW Nuclear Power Plant in Moo York City. He built the first Mekanism Fission Reactor on the Server. The Powerplant also has a Turbine and an Induction Matrix. 
 ![alt](https://i.imgur.com/f29R0YF.png)
 
-### **28.03.26** | **__11.04.26 | Ketchup Virus 2 v3.13 - The Server Side Update__**
+### **__11.04.26 | **__S3.13__** - The Server Side Update__**
 [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server#northern-commonwealth-nc) uploaded [Patch S3.13](https://github.com/excusemoo1/ketchup_virus_2/wiki/Patch-History#110426--ketchup-virus-2-v313---the-server-side-update) onto the Server 
+
+### **13.04.26** | 
