@@ -19,8 +19,11 @@ It was used in an attack on a population center by the ![alt](http://93.186.198.
 
 ## Northern Commonwealth (NC)
 ![alt](https://i.imgur.com/IWTvph7.png)
+### Members:
+- ![alt](url) [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/KV-2-%7C-Server-%7C-Members-%7C-excuse_moo)
+- ![alt](https://i.imgur.com/yMpfojA.png) [Magenta_Two]()(https://camo.githubusercontent.com/aafe87468c6be9d688021e6025da0b53f75895e177b4edd5a534124dbbfcc535/68747470733a2f2f692e696d6775722e636f6d2f4a35445234726b2e706e67) [Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/KV-2-%7C-Server-%7C-Members-%7C-Magenta_Two)
 
-### Red United Front (RUF)
+## Red United Front (RUF)
 ![alt](https://i.imgur.com/9coIIRZ.png)
 
 ## Timeline:
