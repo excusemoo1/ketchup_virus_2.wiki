@@ -3,7 +3,7 @@
 # ![alt](https://i.imgur.com/5JF1fmf.png) English Summary
 **Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.** It's mostly based arround survival but also contains some elements of a factory building pack, because I really wanted to play with the newer versions of Mekansim, cause I mostly played and created 1.12.2 packs before this so I never really got the chance to play with it all that often.  
 
-## Features of the Packs are...**
+## **Features of the Packs are...**
 - Horde Events (![alt](https://i.imgur.com/5tMJUvi.png) [The Hordes](https://www.curseforge.com/minecraft/mc-mods/the-hordes), ![alt](https://i.imgur.com/5tMJUvi.png) [Mebahel's Zombie Horde](https://www.curseforge.com/minecraft/mc-mods/mebahels-zombie-horde) & ![alt](https://i.imgur.com/5tMJUvi.png) [Undead Nights - Zombie Horde Nights](https://www.curseforge.com/minecraft/mc-mods/undead-nights))
 - Thirst and Body Temperature System (![alt](https://i.imgur.com/5tMJUvi.png) [Tough as Nails](https://www.curseforge.com/minecraft/mc-mods/tough-as-nails))
 - Healing only with Medical Equipment (![alt](https://i.imgur.com/5tMJUvi.png) [Rough Tweaks Revamped](https://www.curseforge.com/minecraft/mc-mods/rough-tweaks-revamped))
