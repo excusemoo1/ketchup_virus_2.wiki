@@ -21,7 +21,7 @@ It was used in an attack on a population center by the ![alt](http://93.186.198.
 ![alt](https://i.imgur.com/IWTvph7.png)
 ### Members:
 - ![alt](https://i.imgur.com/yMpfojA.png) [Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/KV-2-%7C-Server-%7C-Members-%7C-Magenta_Two)
-- ![alt](https://i.imgur.com/IyUy38S.png) [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/KV-2-%7C-Server-%7C-Members-%7C-excuse_moo)
+- ![alt](https://i.imgur.com/SToFwvK.png) [excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/KV-2-%7C-Server-%7C-Members-%7C-excuse_moo)
 
 ## Red United Front (RUF)
 ![alt](https://i.imgur.com/9coIIRZ.png)
