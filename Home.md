@@ -1,8 +1,6 @@
 ![](https://i.imgur.com/LfVv0rS.png)
 
-# English Summary
-![alt](https://i.imgur.com/5JF1fmf.png)
-
+# ![alt](https://i.imgur.com/5JF1fmf.png) English Summary
 **Ketchup Virus 2 is a Zombie Apocalypse Modpack in 1.20.1.** It's mostly based arround survival but also contains some elements of a factory building pack, because I really wanted to play with the newer versions of Mekansim, cause I mostly played and created 1.12.2 packs before this so I never really got the chance to play with it all that often.  
 
 ## Features of the Packs are...**
