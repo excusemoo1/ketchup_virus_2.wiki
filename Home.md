@@ -29,9 +29,10 @@
 
 ## Media from the Server
 
-[![Video: Anti-Trust - War Machine][1]](https://www.youtube.com/watch?v=3CM1_Ji6fJ8)
+[![Ketchup Virus 2 Trailer](https://img.youtube.com/vi/IE5pqNjgHDY/0.jpg)]  
+ (https://www.youtube.com/watch?v=IE5pqNjgHDY)  
 
-[1]: data:image/jpeg;base64,/9j/4AAQ...gJKiIgP/9k=
+<small>*click image to [open video](https://www.youtube.com/watch?v=IE5pqNjgHDY)*</small>
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/NMHKddykSMSjqtw?file=/&fileId=544&x=1920&y=1080&a=true&etag=9c6ecf2c2704bf4ea35767568f4e0007)
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6QtL7KFqNnCfH97?file=/&fileId=546&x=1920&y=1080&a=true&etag=024af6845b3aa8340cc4f5b3098f0009)
