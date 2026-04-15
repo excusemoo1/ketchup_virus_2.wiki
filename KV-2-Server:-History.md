@@ -1,3 +1,5 @@
+The IP of the Server is 93.186.198.97:25565
+
 # Official Backstory of the Pack:
 The Year is 2150 and the World is in shambles. You're one of the few lucky (or unlucky) survivors of a worldwide conflict, which started in the Year 2146. After four Years of war the big Population Centers of this world are decimated by Conventional, Chemical, Biological, Nuclear Warfare, Chemical & Biological Warfare. 
 
