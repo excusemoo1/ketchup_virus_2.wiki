@@ -28,13 +28,6 @@
 ![](https://i.imgur.com/J5DR4rk.png) **[Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
 
 ## Media from the Server
-
-[![Ketchup Virus 2 Trailer](https://img.youtube.com/vi/IE5pqNjgHDY/0.jpg)]  
- (https://www.youtube.com/watch?v=IE5pqNjgHDY)  
-
-<small>*click image to [open video](https://www.youtube.com/watch?v=IE5pqNjgHDY)*</small>
-
-
 [![alt](https://img.youtube.com/vi/IE5pqNjgHDY/0.jpg)](https://www.youtube.com/watch?v=IE5pqNjgHDY)
 
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/NMHKddykSMSjqtw?file=/&fileId=544&x=1920&y=1080&a=true&etag=9c6ecf2c2704bf4ea35767568f4e0007)
