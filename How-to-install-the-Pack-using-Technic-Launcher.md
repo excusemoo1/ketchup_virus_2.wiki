@@ -1,4 +1,6 @@
 # ![alt](https://i.imgur.com/5JF1fmf.png) English
-1. Go to the Download Section on [technicpack.net](https://www.technicpack.net/download) and scroll down to the Downloads of the Client. 
+## Go to the Download Page for the Technic Launcher
+Go to the Download Section on [technicpack.net](https://www.technicpack.net/download) and scroll down to the Downloads of the Client. 
 ![alt](https://i.imgur.com/VvmSjHL.png)
-2. Download the Client for your Operating System
+## 2. Download the Client for your Operating System
+Go to the bottom of the Page and Download the right Client for your Operating System. Most People will need the Client for Windows. 
