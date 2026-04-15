@@ -21,13 +21,13 @@
 ![](https://i.imgur.com/uU0tUxQ.png) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
 ![](https://i.imgur.com/uU0tUxQ.png)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | ![alt](https://i.imgur.com/w5sXeRf.png) **[Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)** | ![alt](https://i.imgur.com/7VGwAAb.png) [Official Server](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server)
 
-
 **Content:**
 
 ![](https://i.imgur.com/IyUy38S.png) **[excuse_moo](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-excuse_moo)** **[[Twitch.TV](https://www.twitch.tv/excuse_moo)] [[Youtube.com](https://www.youtube.com/@excuse_moo)] [[X.com](https://x.com/excuse_moo72)] [[GitHub.com](https://github.com/excusemoo1)]**
 
 ![](https://i.imgur.com/J5DR4rk.png) **[Magenta_Two](https://github.com/excusemoo1/ketchup_virus_2/wiki/Members:-Magenta_Two)** **[[Twitch.TV](https://www.twitch.tv/magentatwo)]** **[[Youtube.com](https://www.youtube.com/channel/UC75mmEoh-68lMEunAJOSTUw)]**
 
+## Screenshots from the Server
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/NMHKddykSMSjqtw?file=/&fileId=544&x=1920&y=1080&a=true&etag=9c6ecf2c2704bf4ea35767568f4e0007)
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/6QtL7KFqNnCfH97?file=/&fileId=546&x=1920&y=1080&a=true&etag=024af6845b3aa8340cc4f5b3098f0009)
 ![alt](http://93.186.198.97:8080/apps/files_sharing/publicpreview/itd4PxZY5834TLy?file=/&fileId=545&x=1920&y=1080&a=true&etag=c141757372d3bd95818263f7f4be679f)
