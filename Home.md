@@ -20,7 +20,7 @@ ch habe auch einiges an custom food items in das Modpack integriert. Das meiste 
 - A [Trash System](https://github.com/excusemoo1/ketchup_virus_2/wiki/Mods-&-Features#trash-system) for resource gathering (![alt](https://i.imgur.com/uU0tUxQ.png) [Ketchup Stuff](https://github.com/excusemoo1/ketchup_virus_2/wiki/Mods-&-Features#mod-ketchup-stuff))
 
 ### Links
-**![](https://i.imgur.com/65A1uZN.png) [Discord Link](https://discord.gg/Zjz793y5gX)** |
+**![](https://i.imgur.com/65A1uZN.png) [Discord Link](https://discord.com/invite/7AMFYaTuAz)** |
 ![](https://i.imgur.com/uU0tUxQ.png) **[Bug Tracker](https://github.com/users/excusemoo1/projects/1/views/1)** |
 ![](https://i.imgur.com/uU0tUxQ.png)  **[Wiki](https://github.com/excusemoo1/ketchup_virus_2/wiki)** | ![alt](https://i.imgur.com/w5sXeRf.png) **[Technic Launcher](https://www.technicpack.net/modpack/ketchup-virus-2.2010473)** | ![alt](https://i.imgur.com/7VGwAAb.png) [Official Server](https://github.com/excusemoo1/ketchup_virus_2/wiki/Official-Server)
 
